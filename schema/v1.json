@@ -180,12 +180,14 @@
         "provider": {
           "type": "string",
           "enum": [
-            "gitlab",
+            "repo",
             "r2",
-            "auto"
+            "auto",
+            "gitlab"
           ]
         },
         "gitlab_path": {
+          "description": "Deprecated, ignored.",
           "type": "string"
         }
       },
