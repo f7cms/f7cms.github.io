@@ -250,7 +250,8 @@
             "date",
             "image",
             "object",
-            "list"
+            "list",
+            "select"
           ]
         },
         "required": {
@@ -266,6 +267,25 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/__schema0"
+          }
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "value",
+              "label"
+            ],
+            "additionalProperties": false
           }
         }
       },
