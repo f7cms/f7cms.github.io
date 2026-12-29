@@ -1,9 +1,10 @@
 {
   "repo": "f7cms/blog",
   "versions": [
+    "1.1.1",
     "1.1.0",
     "1.0.0"
   ],
   "unversioned": "1.0.0",
-  "changelog": "# Changelog\n\nF7CMS shows the notes between your site's version and the new one before you update.\n\n## 1.1.0 — 2026-12-29\n\n- Your blog can now get template updates from F7CMS. An update is built by Cloudflare first and only goes live if that\n  build works; your posts, settings and pictures are never touched.\n\n## 1.0.0 — 2026-12-26\n\n- The blog: posts with tags, an RSS feed, a sitemap, light and dark mode, hosted on your own Cloudflare account.\n"
+  "changelog": "# Changelog\n\nF7CMS shows the notes between your site's version and the new one before you update.\n\n## 1.1.1 — 2026-12-29\n\n- Fixes template updates on Cloudflare: the test build of an update needed a `previews` block in `wrangler.jsonc`.\n\n## 1.1.0 — 2026-12-29\n\n- Your blog can now get template updates from F7CMS. An update is built by Cloudflare first and only goes live if that\n  build works; your posts, settings and pictures are never touched.\n\n## 1.0.0 — 2026-12-26\n\n- The blog: posts with tags, an RSS feed, a sitemap, light and dark mode, hosted on your own Cloudflare account.\n"
 }
