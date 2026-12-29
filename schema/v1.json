@@ -222,6 +222,36 @@
         }
       },
       "additionalProperties": false
+    },
+    "template": {
+      "type": "object",
+      "properties": {
+        "repo": {
+          "description": "The template's GitHub repo, `<owner>/<name>`.",
+          "type": "string",
+          "pattern": "^[\\w.-]+\\/[\\w.-]+$"
+        },
+        "version": {
+          "description": "The template release.",
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "files": {
+          "description": "Path patterns of the files the template owns: `*` within a folder, `**` across folders.",
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "repo",
+        "version",
+        "files"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [
