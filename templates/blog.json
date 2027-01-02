@@ -1,10 +1,8 @@
 {
   "repo": "f7cms/blog",
   "versions": [
-    "1.1.1",
-    "1.1.0",
-    "1.0.0"
+    "0.5.0"
   ],
-  "unversioned": "1.0.0",
-  "changelog": "# Changelog\n\nF7CMS shows the notes between your site's version and the new one before you update.\n\n## 1.1.1 — 2026-12-29\n\n- Fixes template updates on Cloudflare: the test build of an update needed a `previews` block in `wrangler.jsonc`.\n\n## 1.1.0 — 2026-12-29\n\n- Your blog can now get template updates from F7CMS. An update is built by Cloudflare first and only goes live if that\n  build works; your posts, settings and pictures are never touched.\n\n## 1.0.0 — 2026-12-26\n\n- The blog: posts with tags, an RSS feed, a sitemap, light and dark mode, hosted on your own Cloudflare account.\n"
+  "unversioned": "0.5.0",
+  "changelog": "# Changelog\n\n## 0.5.0 — 2027-01-02\n\n- First release of the personal blog template: a home page with your introduction, a pinned \"Start here\" post and a\n  Now box; Writing (every post by year), tag pages, About and Now pages.\n- Reading: a serif or sans type, footnotes as notes in the margin, callouts, code with a file name and a copy button,\n  a table of contents on long posts, reading progress.\n- Readers can search every post, reply by email, copy a link, or select a sentence to quote it.\n- Light and dark themes that follow the reader's system and remember their choice.\n- Full posts in the RSS feed, a sitemap, link previews and structured data for search engines.\n"
 }
