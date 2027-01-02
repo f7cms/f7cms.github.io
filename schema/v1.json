@@ -309,6 +309,20 @@
               },
               "label": {
                 "type": "string"
+              },
+              "color": {
+                "description": "A colour choice as #rrggbb: F7CMS shows a swatch.",
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              },
+              "font": {
+                "description": "The kind of typeface the choice stands for: F7CMS shows it and writes posts in it.",
+                "type": "string",
+                "enum": [
+                  "serif",
+                  "sans",
+                  "mono"
+                ]
               }
             },
             "required": [
