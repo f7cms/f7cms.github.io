@@ -1,8 +1,9 @@
 {
   "repo": "f7cms/blog",
   "versions": [
+    "0.5.1",
     "0.5.0"
   ],
   "unversioned": "0.5.0",
-  "changelog": "# Changelog\n\n## 0.5.0 — 2027-01-02\n\n- First release of the personal blog template: a home page with your introduction, a pinned \"Start here\" post and a\n  Now box; Writing (every post by year), tag pages, About and Now pages.\n- Reading: a serif or sans type, footnotes as notes in the margin, callouts, code with a file name and a copy button,\n  a table of contents on long posts, reading progress.\n- Readers can search every post, reply by email, copy a link, or select a sentence to quote it.\n- Light and dark themes that follow the reader's system and remember their choice.\n- Full posts in the RSS feed, a sitemap, link previews and structured data for search engines.\n"
+  "changelog": "# Changelog\n\n## 0.5.1 — 2027-01-02\n\n- Look in F7CMS shows each accent as its colour and each type as a sample, with a line on what they change.\n- With Sans picked, F7CMS shows your posts in the sans type while you write.\n\n## 0.5.0 — 2027-01-02\n\n- First release of the personal blog template: a home page with your introduction, a pinned \"Start here\" post and a\n  Now box; Writing (every post by year), tag pages, About and Now pages.\n- Reading: a serif or sans type, footnotes as notes in the margin, callouts, code with a file name and a copy button,\n  a table of contents on long posts, reading progress.\n- Readers can search every post, reply by email, copy a link, or select a sentence to quote it.\n- Light and dark themes that follow the reader's system and remember their choice.\n- Full posts in the RSS feed, a sitemap, link previews and structured data for search engines.\n"
 }
